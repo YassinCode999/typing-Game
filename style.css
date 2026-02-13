@@ -1,0 +1,82 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    color: #fff;
+}
+
+.game-container {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    width: 400px;
+    max-width: 90%;
+}
+
+.text-box h1 {
+    margin: 0 0 10px;
+    font-size: 2rem;
+    text-align: center;
+    color: #ffd700;
+}
+
+.text-box p {
+    font-size: 1.2rem;
+    text-align: center;
+    min-height: 40px;
+    padding: 10px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 10px;
+}
+
+.game-form {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.status {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+#valid {
+    text-align: center;
+    font-size: 1rem;
+    min-height: 20px;
+    color: #00ff00;
+}
+
+textarea#usertext {
+    resize: none;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    font-size: 1rem;
+    outline: none;
+}
+
+button#btn {
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    background: #ffd700;
+    color: #000;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.2s;
+}
+
+button#btn:hover {
+    transform: scale(1.05);
+    background: #ffc107;
+}
